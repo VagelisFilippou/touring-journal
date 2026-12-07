@@ -9,15 +9,15 @@ sources:
   MAN-RA:     {kind: factory, ref: "…/Manual/Individual/3.Rear_Axle.PDF p2-p7 (33-0/3…): track, travel, springs, dampers, ARB, final drives, LSD"}
   MAN-RA39:   {kind: factory, ref: "…/Manual/Individual/3.Rear_Axle.PDF p39 (33-31/1): rear axle carrier check dims A-D. Copy: docs/drawings/rear_axle_carrier_check_dims.png"}
   MAN-FRAME:  {kind: factory, ref: "…/Manual/02_1502-2002turbo_Rep-Anleitung…pdf p546-547 (41-0/3, 9.71): Rahmenkontrollmaße 1602-2002tii + all Touring. Copy: docs/drawings/frame_check_*.png"}
-  MAN-ST:     {kind: factory, ref: "01_Car/Parts/Steering/32112670555_6.pdf and Manual 25.Steering_Wheel_Alignment.PDF p2-3 (32-0/3): alignment at normal load, steering ratio, lock"}
+  MAN-ST:     {kind: factory, ref: "01_Car/Parts/Steering/Reference/32112670555_6.pdf and Manual 25.Steering_Wheel_Alignment.PDF p2-3 (32-0/3): alignment at normal load, steering ratio, lock"}
   MAN-WT:     {kind: factory, ref: "…/Manual/Individual/26.Wheels_Tires.PDF p2 (36-0/3): rims, tyres, pressures"}
   MAN-GB:     {kind: factory, ref: "…/Manual/Individual/18.Gearbox.PDF p3,p5 (23-0/3, 23-0/5): Getrag 232, 235/5 ratios"}
   MAN-CL:     {kind: factory, ref: "…/Manual/Individual/8.Clutch.PDF p2 (21-0/4)"}
   MAN-BR:     {kind: factory, ref: "…/Manual/Individual/7.Brakes.PDF p2-3 (34-0/3)"}
   MAN-ENG:    {kind: factory, ref: "…/Manual/Individual/11.Engine_Mechanical.pdf p3 (11-0/3): engine data, rev limits"}
-  VIN-PLATE:  {kind: car, ref: "01_Car/Service_Data/BMW_1600_Touring_Technical_Details.docx, VIN plate photo: GVW 1450, rear axle 780 kg"}
-  TD:         {kind: car, ref: "01_Car/Service_Data/BMW_1600_Touring_Technical_Details.docx: fitted parts of THIS car"}
-  KONI-CAT:   {kind: supplier, ref: "01_Car/Parts/Front_Axle/Koni_Shock_Absorbers/AutoCatalog.pdf (BMW E10 section): 86-1519 / 80-1868"}
+  VIN-PLATE:  {kind: car, ref: "01_Car/Documents/BMW_1600_Touring_Technical_Details.docx, VIN plate photo: GVW 1450, rear axle 780 kg"}
+  TD:         {kind: car, ref: "01_Car/Documents/BMW_1600_Touring_Technical_Details.docx: fitted parts of THIS car"}
+  KONI-CAT:   {kind: supplier, ref: "01_Car/Parts/Front_Axle/BMW-SUS-P0016_Front_dampers_Koni_Sport_yellow_86_1519SPORT/AutoCatalog.pdf (BMW E10 section): 86-1519 / 80-1868"}
   # --- books / secondary --------------------------------------------------------------
   GH:         {kind: book, ref: "05_Reference/Books/Gert_Hack_GS-Tuning_(german).pdf (Gert Hack, BMW GS-Tuning, 1971). Book page = PDF page + 3"}
   GH-p9:      {kind: book, ref: "GH p.9: kerb weights, acceleration data"}
@@ -30,7 +30,7 @@ sources:
   GH-p99:     {kind: book, ref: "GH p.99: anti-roll bar sizes"}
   GH-p101:    {kind: book, ref: "GH p.101: tyre rolling circumferences"}
   FAQ:        {kind: own, ref: "05_Reference/BMW_02_FAQ.docx (owner's knowledge base)"}
-  SPR:        {kind: own, ref: "01_Car/Calculations/BMW2002Springs.xlsx (spring dims, colour classes, forum-calculated rates)"}
+  SPR:        {kind: own, ref: "01_Car/Engineering/BMW2002Springs.xlsx (spring dims, colour classes, forum-calculated rates)"}
   LSD-DOC:    {kind: secondary, ref: "05_Reference/Manuals_Flyers_Specs/BMW_02/2002_Strongest2002LimitedSlipDifferentialBuild.docx"}
   CLUB-CMP:   {kind: club, ref: "05_Reference/Manuals_Flyers_Specs/BMW_02/VERGLEICH+TOURING-LIMOSINE-1920w.webp: Touring vs sedan (Touring height 1360, tank 52 L, kerb 1030) + side drawing"}
   GO-BP:      {kind: drawing, ref: "getoutlines.com BMW 2002 tii blueprint (CC BY 4.0), docs/overlays/getoutlines_2002tii — display only"}
